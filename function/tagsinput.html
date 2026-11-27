@@ -1,0 +1,100 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-tagsinput/tagsinput.css"/>
+<script src="../amplugins/amazeui-tagsinput/tagsinput.js"></script>
+
+<style>
+  .am-form .am-tagsinput {
+    min-width: 100%;
+  }
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">tags标签</span>    
+</header>
+
+<section class="content">
+	
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>使用 input</h3></div>
+	
+	<input id="tags-1" type="text" value="Amsterdam,Washington,Sydney,Beijing,Cairo" data-role="tagsinput" />
+	
+	<script type="text/javascript">
+		$('#tags-1').val()
+		// "Amsterdam,Washington,Sydney,Beijing,Cairo"
+		
+		$('#tags-2').tagsinput('items')
+		// ["Amsterdam", "Washington", "Sydney", "Beijing", "Cairo"]
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>使用 select</h3></div>
+	
+	<select id="tags-select" multiple data-role="tagsinput">
+	  	<option value="Amsterdam">Amsterdam</option>
+	  	<option value="Washington">Washington</option>
+	  	<option value="Sydney">Sydney</option>
+	  	<option value="Beijing">Beijing</option>
+	  	<option value="Cairo">Cairo</option>
+	</select>
+	
+	<script type="text/javascript">
+		$('#tags-select').val();
+		// ["Amsterdam","Washington","Sydney","Beijing","Cairo"]
+		
+		$('#tags-select').tagsinput('items');
+		// ["Amsterdam","Washington","Sydney","Beijing","Cairo"]
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>在表单中使用</h3></div>
+	
+	<div class="am-g">
+	  <div class="am-u-md-8 am-u-md-centered">
+	    <form class="am-form" action="" method="post">
+	      <div class="am-form-group">
+	        <label for="tags-10">输入标签：</label>
+	        <input id="tags-10" type="text" value="" data-role="tagsinput"/>
+	      </div>
+	      
+	    </form>
+	  </div>
+	</div>
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

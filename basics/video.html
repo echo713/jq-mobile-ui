@@ -1,0 +1,66 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-videojs/video.css"/>
+<script src="../amplugins/amazeui-videojs/video.js"></script>
+
+<style type="text/css">
+.video-js{
+	width: 100%!important;
+	height: 3rem!important;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">视频</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>videojs</h3></div>
+	
+	<video id="example_video_1" class="video-js vjs-amazeui" controls preload="none"  poster="http://video-js.zencoder.com/oceans-clip.png" data-setup="{}">
+	    <source src="../amplugins/amazeui-videojs/test.mp4" type='video/mp4' />
+	  	<!--<source src="../amplugins/amazeui-videojs/test.webm" type='video/webm' />
+	  	<source src="../amplugins/amazeui-videojs/test.ogv" type='video/ogg' />-->
+	  	<track kind="captions" src="video.js/demo.captions.vtt" srclang="en" label="English"></track><!-- Tracks need an ending tag thanks to IE9 -->
+	  	<track kind="subtitles" src="video.js/demo.captions.vtt" srclang="en" label="English"></track><!-- Tracks need an ending tag thanks to IE9 -->
+	  	<p class="vjs-no-js">To view this video please enable JavaScript, and consider upgrading to a web browser that <a href="http://videojs.com/html5-video-support/" target="_blank">supports HTML5 video</a></p>
+	</video>
+	
+	
+	<script>
+	  videojs.options.flash.swf = "../amplugins/amazeui-videojs/video-js.swf";
+	</script>
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

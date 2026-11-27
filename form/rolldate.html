@@ -1,0 +1,253 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">时间选择</span>    
+</header>
+
+<section class="content">
+
+<div class="info2">
+    <ul class="am-nav am-nav-pills am-nav-justify tabnav">
+        <li><a href="date.html">barrati</a></li>
+        <li class="am-active"><a href="rolldate.html">rolldate</a></li>
+    </ul>
+</div>
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>支持格式：(无限制)</h3></div>
+
+    <p class="f14">规则：年-YYYY 月-MM 日-DD 时-hh 分-mm 秒-ss 使用/、-、空格、:之一分隔，可以随意组合，不建议单个重复</p>	
+    <input type="text" class="am-form-field am-margin-top-sm"  id="date1" placeholder="YYYY-MM">
+    <input type="text" class="am-form-field am-margin-top-sm"  id="date2" placeholder="YYYY-MM-DD hh:mm:ss">    	
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>回调函数</h3></div>
+
+    <p class="f14">init、moveEnd、confirm、cancel</p> 
+    <input type="text" class="am-form-field am-margin-top-sm"  id="date3" placeholder="完整实例">
+
+    <p class="f14 am-margin-top-lg">init return false可阻止插件运行</p> 
+    <input type="text" class="am-form-field am-margin-top-sm"  id="date4" placeholder="init">
+
+    <p class="f14 am-margin-top-lg">confirm return false阻止插件运行,return其他值可以修改日期展示</p> 
+    <input type="text" class="am-form-field am-margin-top-sm"  id="date5" placeholder="confirm修改日期">        
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>自定义语言</h3></div>
+
+    <input type="text" class="am-form-field"  id="date6" placeholder="lang">       
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>设置默认日期</h3></div>
+
+    <input type="text" class="am-form-field"  id="date7" placeholder="设置默认日期">        
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>el传dom对象</h3></div>
+
+    <input type="text" class="am-form-field"  id="date8" placeholder="el传dom对象">        
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>分钟间隔</h3></div>
+
+    <input type="text" class="am-form-field"  id="date9" placeholder="分钟间隔5">        
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>使用原生click</h3></div>
+
+    <input type="text" class="am-form-field"  id="date10" placeholder="trigger:'click'">        
+</div>
+
+<div class="info2 mg-t15">
+    <div class="stitle"><h3>不传el</h3></div>
+
+    <input type="text" class="am-form-field"  id="date11" placeholder="不传el">        
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+    <div class="stitle"><h3>其他示例</h3></div>
+
+    <input type="text" class="am-form-field"  id="date12" placeholder="不能小于当前的日期">        
+</div>
+
+
+</section>
+
+<script type="text/javascript">
+$(function(){
+    new Rolldate({
+        el: '#date1',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2030
+    }); 
+
+    new Rolldate({
+        el: '#date2',
+        format: 'YYYY-MM-DD hh:mm:ss',
+        beginYear: 2000,
+        endYear: 2100
+    })
+
+    /* 回调函数
+     * tips:    在vue及其他mvvm框架中使用时，在confirm中修改v-model绑定的数据即可
+     */
+    new Rolldate({
+        el: '#date3',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        init: function() {
+            console.log('插件开始触发');
+        },
+        moveEnd: function(scroll) {
+            console.log(scroll)
+            console.log('滚动结束');
+        },
+        confirm: function(date) {
+            console.log(date)
+            console.log('确定按钮触发');
+        },
+        cancel: function() {
+            console.log('插件运行取消');
+        }
+    })
+    new Rolldate({
+        el: '#date4',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        init: function() {
+            if (1 == 1) {
+                console.log('阻止插件继续执行');
+                return false;
+            }
+        }
+    })
+    new Rolldate({
+        el: '#date5',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        confirm: function(date) {
+            return date.replace(/-/g, '/');
+        }
+    })
+
+
+    // 自定义语言
+    var lang = {
+        title: '自定义标题',
+        cancel: '取消',
+        confirm: '确认',
+        year: '年',
+        month: '月',
+        day: '日',
+        hour: '时',
+        min: '分',
+        sec: '秒'
+    };
+    // 如果某个值未修改可不传 以上同 var lang = {title:'自定义标题'} 允许传空串
+    new Rolldate({
+        el: '#date6',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        lang: lang
+    })
+
+    // 设置默认日期 内部使用document.getElementById('date').bindDate = new Date('2019/05/13');
+    new Rolldate({
+        el: '#date7',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        value: '2017-10-21' //或2017-10-21 23:52:50
+    })
+
+    // el传dom对象，只支持单个
+    new Rolldate({
+        el: document.getElementById('date8'),
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100
+    })
+
+    // 分钟按指定数分隔
+    new Rolldate({
+        el: '#date9',
+        format: 'hh:mm',
+        minStep: 5
+    })
+    // 使用原生click
+    new Rolldate({
+        el: '#date10',
+        trigger: 'click'
+    })
+    // 不传el
+    var el = document.getElementById('date11');
+    el.addEventListener('click', function() {
+        rd.show();
+    })
+    var rd = new Rolldate({
+        confirm: function(date) {
+            el.value = date;
+        }
+    })
+
+    // 其他示例
+    //日期判断
+    new Rolldate({
+        el: '#date12',
+        format: 'YYYY-MM-DD',
+        beginYear: 2000,
+        endYear: 2100,
+        confirm: function(date) {
+            var d = new Date(),
+                d1 = new Date(date.replace(/\-/g, "\/")),
+                d2 = new Date(d.getFullYear() + '/' + (d.getMonth() + 1) + '/' + d.getDate()); //如果非'YYYY-MM-DD'格式，需要另做调整
+
+            if (d1 < d2) {
+                alert('不能小于当前的日期');
+                return false;
+            }
+        }
+    })
+});
+</script>
+
+<script src="../plugins/rolldate/rolldate.js"></script>
+</body>
+</html>

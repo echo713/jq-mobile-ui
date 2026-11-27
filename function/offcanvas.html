@@ -1,0 +1,117 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">侧边栏</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>默认样式</h3></div>
+	
+	<!-- 链接触发器， href 属性为目标元素 ID -->
+	<a href="#doc-oc-demo1" class="am-btn am-btn-primary" data-am-offcanvas>点击显示侧边栏</a>
+
+	<!-- 侧边栏内容 -->
+	<div id="doc-oc-demo1" class="am-offcanvas">
+	    <div class="am-offcanvas-bar">
+		    <div class="am-offcanvas-content">
+		        <p>
+				我不愿让你一个人 <br/>
+				承受这世界的残忍 <br/>
+				我不愿眼泪陪你到 永恒
+		        </p>
+		    </div>
+	    </div>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>Push 效果</h3></div>
+	
+	<button class="am-btn am-btn-success" data-am-offcanvas="{target: '#doc-oc-demo3', effect: 'push'}">右侧显示边栏</button>
+
+	<div id="doc-oc-demo3" class="am-offcanvas">
+	    <div class="am-offcanvas-bar am-offcanvas-bar-flip">
+		    <div class="am-offcanvas-content">
+		        <p>
+				我不愿让你一个人 <br/>
+				承受这世界的残忍 <br/>
+				我不愿眼泪陪你到 永恒 <br/>
+		        </p>		   
+		    </div>
+	    </div>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>js 调用</h3></div>
+	
+	
+	<div id="my-offcanvas" class="am-offcanvas">
+	    <div class="am-offcanvas-bar">
+	    	<div class="am-offcanvas-content">
+				<p>
+				你那张略带着 <br/>
+				一点点颓废的脸孔 <br/>
+				轻薄的嘴唇 <br/>
+				含着一千个谎言
+				</p>
+	    	</div>
+	    </div>
+	</div>
+
+	<button class="am-btn am-btn-warning doc-oc-js" data-rel="open">打开侧边栏</button>
+	<button class="am-btn am-btn-danger doc-oc-js" data-rel="close">关闭侧边栏</button>
+
+	<script>
+	  $(function() {
+	    var id = '#my-offcanvas';
+	    var $myOc = $(id);
+	    $('.doc-oc-js').on('click', function() {
+	      $myOc.offCanvas($(this).data('rel'));
+	    });
+	
+	    $myOc.on('open.offcanvas.amui', function() {
+	      console.log(id + ' 打开了。');
+	    }).on('close.offcanvas.amui', function() {
+	      console.log(id + ' 关闭了。');
+	    });
+	  });
+	</script>
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

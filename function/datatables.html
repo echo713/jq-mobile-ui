@@ -1,0 +1,149 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-datatables/datatables.css"/>
+<script src="../amplugins/amazeui-datatables/datatables.js"></script>
+<script src="../amplugins/amazeui-datatables/datatables.responsive.js"></script>
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">动态表格</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>基本使用</h3></div>
+	
+	<div class="am-g am-scrollable-horizontal">
+		<table class="am-table am-table-striped am-table-bordered am-table-compact" id="example">
+		  	<thead>
+			    <tr>
+				    <th>Rendering engine</th>
+				    <th>Browser</th>
+				    <th>Platform(s)</th>
+				    <th>Engine version</th>
+				    <th>Grade</th>
+			    </tr>
+			</thead>
+			
+		    <tfoot>
+			    <tr>
+				    <th>Rendering engine</th>
+				    <th>Browser</th>
+				    <th>Platform(s)</th>
+				    <th>Engine version</th>
+				    <th>Grade</th>
+			    </tr>
+		    </tfoot>
+		    
+			<tbody>
+			    <tr class="odd gradeX">
+				    <td>Trident</td>
+				    <td>Internet Explorer 4.0</td>
+				    <td>Win 95+</td>
+				    <td class="center"> 4</td>
+				    <td class="center">X</td>
+				</tr>
+				
+			    <tr class="even gradeC">
+				    <td>Trident</td>
+				    <td>Internet Explorer 5.0</td>
+				    <td>Win 95+</td>
+				    <td class="center">5</td>
+				    <td class="center">C</td>
+				</tr>
+			    <!-- more data -->
+			</tbody>
+		</table>
+	</div>
+	
+	<script>
+	  $(function() {
+	    $('#example').DataTable();
+	  });
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>响应式</h3></div>
+
+	<div class="am-g ">
+		<table class="am-table am-table-striped am-table-bordered am-table-compact am-text-nowrap wdh-100p" id="example2">
+		  	<thead>
+			    <tr>
+				    <th>Rendering engine</th>
+				    <th>Browser</th>
+				    <th>Platform(s)</th>
+				    <th>Engine version</th>
+				    <th>Grade</th>
+			    </tr>
+			</thead>
+			
+		    <tfoot>
+			    <tr>
+				    <th>Rendering engine</th>
+				    <th>Browser</th>
+				    <th>Platform(s)</th>
+				    <th>Engine version</th>
+				    <th>Grade</th>
+			    </tr>
+		    </tfoot>
+		    
+			<tbody>
+			    <tr class="odd gradeX">
+				    <td>Trident</td>
+				    <td>Internet Explorer 4.0</td>
+				    <td>Win 95+</td>
+				    <td class="center"> 4</td>
+				    <td class="center">X</td>
+				</tr>
+				
+			    <tr class="even gradeC">
+				    <td>Trident</td>
+				    <td>Internet Explorer 5.0</td>
+				    <td>Win 95+</td>
+				    <td class="center">5</td>
+				    <td class="center">C</td>
+				</tr>
+			    <!-- more data -->
+			</tbody>
+		</table>
+	</div>
+	
+	<script type="text/javascript">
+		$('#example2').DataTable({
+		  responsive: true,
+		  dom: 'ti'
+		});
+	</script>
+</div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-keyboard/keyboard.css">
+<script src="../amplugins/amazeui-keyboard/keyboard.min.js"></script>
+</head>
+
+<body>
+	
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">虚拟键盘</span>    
+</header>
+
+<section class="content">
+
+<div class="info2 bgc-white">
+	<ul class="am-nav am-nav-pills am-nav-justify tabnav">
+	    <li class="am-active"><a href="keyboard.html">虚拟键盘</a></li>
+	  	<li><a href="keyboard2.html">安全支付</a></li>
+	</ul>	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>英文键盘</h3></div>
+	
+	<div class="am-panel-bd">
+		<input style="width: 100%;" class="English1" placeholder='正常英文键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<input style="width: 100%;" class="English2" placeholder='混淆英文键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<input style="width: 100%;" class="English3" placeholder='符号扩展英文键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<p>英文键盘除了正常键盘还支持混淆式键盘、符号扩展键盘供在不同环境下使用。</p>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>数字键盘</h3></div>
+	
+	<div class="am-panel-bd">
+		<input style="width: 300px;" class="Number1" placeholder='正常数字键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<input style="width: 300px;" class="Number2" placeholder='混淆数字键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<input style="width: 300px;" class="Number3" placeholder='符号扩展数字键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<p>数字键盘也同样是除了正常键盘还支持混淆式键盘、符号扩展键盘供在不同环境下使用。</p>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>中文键盘</h3></div>
+	
+	<div class="am-panel-bd">
+		<input style="width: 300px;" class="Chinese" placeholder='中文键盘' />
+		<hr data-am-widget="divider" style="" class="am-divider am-divider-default" />
+		<p>重头戏来了!!中文键盘,目前1.0版本仅支持首字母查找中文,2.0版本将更新全拼查找</p>
+		<p>中文键盘不同上面两个,没有混淆,自带扩展</p>
+		<p>目前收录中文2000+具体多少我也忘了</p>
+	</div>
+	
+</div>
+
+<div class="am-keyboard am-keyboard-number">
+
+</div>
+
+<div class="am-keyboard am-keyboard-English">
+</div>
+
+<div class="am-keyboard am-keyboard-Chinese">
+
+</div>
+</section>
+
+
+<script>
+$('.English1').keyboard({
+	type: 'English', //English/Number/Chinese
+	upset: false,
+	extend: false
+});
+$('.English2').keyboard({
+	type: 'English', //English/Number/Chinese
+	upset: true,
+	extend: false
+});
+$('.English3').keyboard({
+	type: 'English', //English/Number/Chinese
+	upset: false,
+	extend: true
+});
+$('.Number1').keyboard({
+	type: 'Number', //English/Number/Chinese
+	upset: false,
+	extend: false
+});
+$('.Number2').keyboard({
+	type: 'Number', //English/Number/Chinese
+	upset: true,
+	extend: false
+});
+$('.Number3').keyboard({
+	type: 'Number', //English/Number/Chinese
+	upset: false,
+	extend: true
+});
+
+$('.Chinese').keyboard({
+	type: 'Chinese', //English/Number/Chinese
+});
+$('.guanbi').click(function() {
+	$().keyboard_End();
+});
+</script>
+		
+</body>
+</html>

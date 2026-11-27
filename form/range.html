@@ -1,0 +1,60 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">范围选取</span>    
+</header>
+
+<section class="content">
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>范围选取</h3></div>
+	
+	<div class="info"><div  id="noUiSlider" class="wdh-260 mg-t20"></div></div>
+	
+</div>	
+
+</section>
+
+<link rel="stylesheet" type="text/css" href="../plugins/noUiSlider/nouislider.css" />
+<script src="../plugins/noUiSlider/nouislider.js" type="text/javascript" charset="utf-8"></script>
+
+<script type="text/javascript">
+//noUiSlider 滑块
+var slider = document.getElementById('noUiSlider');
+noUiSlider.create(slider, {
+	start: [20, 80],
+	connect: true,
+	range: {
+		'min': 0,
+		'max': 100
+	}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">二维码</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>二维码生成</h3></div>
+	
+	<div class="am-input-group mg-b15">
+  		<input type="text" class="am-form-field" id="doc-qr-text">
+        <span class="am-input-group-btn">
+        	<button class="am-btn am-btn-default" type="button" id="doc-gen-qr">生成</button>
+      	</span>
+	</div>
+	
+	<div id="doc-qrcode" class="am-text-center"></div>
+</div>
+
+<script>
+$(function() {
+	var $input = $('#doc-qr-text');
+	$qr = $('#doc-qrcode');
+
+	function makeCode(text) {
+	  $qr.empty().qrcode(text);
+	}
+
+	//$input.val(location.href);
+	//makeCode(location.href);
+	$input.val("http://amazeui.org/");
+	makeCode("http://amazeui.org/");
+
+	$('#doc-gen-qr').on('click', function() {
+	  makeCode($input.val());
+	});
+
+	$input.on('focusout', function() {
+	  makeCode($input.val());
+	});
+});
+</script>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>高级二维码</h3></div>
+	
+	<div id="cqrcode"></div>
+</div>
+
+<script src="../plugins/qrcode/jquery.qrcode.js" type="text/javascript" charset="utf-8"></script>
+<script src="../plugins/qrcode/utf.js" type="text/javascript" charset="utf-8"></script>
+<script>
+$(function() {
+	$('#cqrcode').qrcode({
+	    render : "canvas",    
+	    text : "https://www.baidu.com/",
+	    width : "150",              
+	    height : "150",             
+	    background : "#ffffff",      
+	    foreground : "#000000",       
+	    src: "../img/c2.jpg",            
+	});  
+});
+</script>
+
+</section>
+
+</body>
+</html>

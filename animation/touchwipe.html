@@ -1,0 +1,123 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<style type="text/css">
+.jiantl,
+.jiantr{
+	position: fixed;
+	top: 50%;
+	z-index: 999;
+}
+.jiantl i,
+.jiantr i{
+	font-size: .28rem;
+	-webkit-animation-duration:1.5s;
+	animation-duration:1.5s;
+	-webkit-animation-fill-mode:both;
+	animation-fill-mode:both;
+	animation-iteration-count:infinite;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-timing-function:linear;
+	animation-timing-function:linear;
+	color: #808080;
+	position:relative;
+	width: .05rem;
+}
+.jiantl{	
+	left: 0rem;	
+}
+.jiantl i{
+	-webkit-animation-name:movel;
+	animation-name:movel;
+}
+.jiantr{	
+	right: .05rem;	
+}
+.jiantr i{
+	-webkit-animation-name:mover;
+	animation-name:mover;
+}
+
+@keyframes movel {
+	0% {left: 100%;	 opacity: 0;}
+	70% {left: 30%; opacity: 1;}
+	100% {left: 0%;opacity: 0;}
+}
+@keyframes mover {
+	0% {right: 100%;	 opacity: 0;}
+	70% {right: 30%; opacity: 1;}
+	100% {right: 0%;opacity: 0;}
+}	
+	
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+  <span class="tow1">触摸滑动</span>    
+</header>
+
+<section class="content">
+<div class="jiantl">
+	<i class="fa fa-angle-left "></i>
+	<i class="fa fa-angle-left "></i>
+</div>
+
+<div class="jiantr">
+	<i class="fa fa-angle-right "></i>
+	<i class="fa fa-angle-right "></i>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>触摸滑动</h3></div>
+	
+	<img class="am-margin-bottom-ml" src="../img/a1.jpg"/>
+	<img class="am-margin-bottom-ml" src="../img/a2.jpg"/>
+	<img class="am-margin-bottom-ml" src="../img/a3.jpg"/>
+	
+</div>
+
+</section>
+
+<script type="text/javascript" src="../plugins/touchwipe/touchwipe.js"></script>
+
+<script type="text/javascript">
+$(function(){
+	$("html").touchwipe({
+    min_move_x : 200, 
+    min_move_y : 200, 
+    
+    wipeLeft : function() {      
+    	alert("向左滑了！")
+    },
+    wipeRight : function() {
+    	alert("向右滑了！")
+    },
+ 	});	
+});
+
+</script>
+
+</body>
+</html>

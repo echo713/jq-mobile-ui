@@ -1,0 +1,149 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">单/复选框</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>复选框</h3></div>
+	
+	<div class="am-btn-group" data-am-button>
+	  	<label class="am-btn am-btn-primary">
+	    	<input type="checkbox" name="doc-js-btn" value="苹果"> 苹果
+	  	</label>
+	 	
+	 	<label class="am-btn am-btn-primary">
+	    	<input type="checkbox" name="doc-js-btn" value="橘子"> 橘子
+	  	</label>
+	  	
+	  	<label class="am-btn am-btn-primary">
+	    	<input type="checkbox" name="doc-js-btn" value="香蕉"> 香蕉
+	  	</label>
+	</div>	
+</div>
+
+<script>
+$(function() {
+	var $cb = $('[name="doc-js-btn"]');
+	$cb.on('change', function() {
+	  var checked = [];
+	  $cb.filter(':checked').each(function() {
+	    checked.push(this.value);
+	  });
+
+	  console.log('复选框选中的是：', checked.join(' | '));
+	});
+});
+</script>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>单选框</h3></div>
+
+	<div class="am-btn-group doc-js-btn-1" data-am-button>
+	  	<label class="am-btn am-btn-primary">
+	   	 	<input type="radio" name="options" value="选项 1" id="option1"> 选项 1
+	  	</label>
+
+	  	<label class="am-btn am-btn-primary">
+	    	<input type="radio" name="options" value="选项 2" id="option2"> 选项 2
+	  	</label>
+
+	  	<label class="am-btn am-btn-primary">
+	   		<input type="radio" name="options" value="选项 3" id="option3"> 选项 3
+	  	</label>
+
+	  	<label class="am-btn am-btn-primary am-disabled">
+	    	<input type="radio" name="options" value="选项 4" id="option4"> 选项 4
+	  	</label>
+	</div>
+</div>
+
+<script>
+// 获取选中的值
+$(function() {
+	var $radios = $('[name="options"]');
+	$radios.on('change',function() {
+	  console.log('单选框当前选中的是：', $radios.filter(':checked').val());
+	});
+});
+</script>
+
+<div class="info2 mg-t15 mb-20">
+	<div class="stitle"><h3>简单选框</h3></div>
+
+	<div class="am-btn-group-stacked ubutton" data-am-button>
+	  	<label class="am-btn am-disabled">
+		    <input type="radio" name="options2" value="选项 1" class="needsclick">
+		    <div class="clear">
+		    	<span class="fl">2020年2月10日</span>
+		    	<span class="fr">剩余名额：0</span>
+		    </div>
+	  	</label>
+	  
+	 	<label class="am-btn">
+		    <input type="radio" name="options2" value="选项 2" class="needsclick"> 
+		    <div class="clear">
+		    	<span class="fl">2020年2月11日</span>
+		    	<span class="fr">剩余名额：5</span>
+		    </div>
+	  	</label>
+	  
+	  	<label class="am-btn">
+		    <input type="radio" name="options2" value="选项 3" class="needsclick"> 
+		    <div class="clear">
+		    	<span class="fl">2020年2月12日</span>
+		    	<span class="fr">剩余名额：2</span>
+		    </div>
+	 	</label>
+	  
+	  	<label class="am-btn">
+		    <input type="radio" name="options2" value="选项 4" class="needsclick"> 
+		    <div class="clear">
+		    	<span class="fl">2020年2月13日</span>
+		    	<span class="fr">剩余名额：13</span>
+		    </div>
+	  	</label>
+	</div>
+</div>	
+
+<script>
+$(function() {
+  var $radios = $('[name="options2"]');
+  $radios.on('change',function() {
+    console.log('单选框当前选中的是：', $radios.filter(':checked').val());
+  });
+});
+</script>
+
+</section>
+
+</body>
+</html>

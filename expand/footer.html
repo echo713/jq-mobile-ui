@@ -1,0 +1,123 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<style>
+.fixed-btn,
+.fixed-page{
+	display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">页脚</span>    
+</header>
+
+<footer class="footer">
+	<ul>
+		<li><a href="javascript:;"><i class="am-icon-home"></i>第一个按钮</a></li>
+		<li><a href="javascript:;"><i class="am-icon-phone"></i>第二个按钮</a></li>
+		<li><a href="javascript:;"><i class="am-icon-photo"></i>第三个按钮</a></li>
+		<li><a href="javascript:;"><i class="am-icon-fax"></i>第四个按钮</a></li>
+	</ul>
+</footer>
+
+<div class="fixed-btn">
+	<a href="special_activity_sign.html"><i class="fa fa-edit"></i>我要报名</a> 
+</div>
+
+<div class="fixed-page">
+	<ul data-am-widget="pagination" class="am-pagination am-pagination-select">
+		<li class="am-pagination-prev "><a href="#" class="">上一页</a></li>
+		<li class="am-pagination-select">
+	        <select>
+	          	<option value="#" class="">1/1</option>
+	      	</select>
+	    </li>
+		<li class="am-pagination-next "><a href="#" class="">下一页</a></li>
+	</ul>
+</div>
+
+
+<section class="content">
+
+<div class="info2">
+	<ul class="am-nav am-nav-pills am-nav-justify tabnav">
+	    <li class="am-active"><a href="javascript:;">底部切块</a></li>
+	  	<li><a href="javascript:;">底部按钮</a></li>
+	  	<li><a href="javascript:;">底部分页</a></li>
+	</ul>
+</div>	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>页脚样式</h3></div>
+	
+    <footer data-am-widget="footer" class="am-footer am-footer-default" data-am-footer="{  }">
+		<div class="am-footer-switch">
+		    <span class="am-footer-ysp" data-rel="mobile" data-am-modal="{target: '#am-switch-mode'}">
+				自闭版
+			</span>
+  			<span class="am-footer-divider"> | </span>
+	        <a id="godesktop" data-rel="desktop" class="am-footer-desktop" href="javascript:">
+				战狼版
+	        </a>
+		</div>
+		
+		<div class="am-footer-miscs ">
+			<p>由 <a href="javascript:;" target="_blank" class="">Echo</a>提供技术支持</p>
+    		<p>CopyRight©2019  Luku Inc.</p>
+    		<p>浙ICP备xxxxxxxx</p>
+		</div>
+	</footer>
+	
+</div>
+
+
+</section>
+
+<script>
+$(function() {
+	$(".tabnav li").click(function(){
+		var num = $(this).index();
+		$(this).addClass("am-active").siblings().removeClass("am-active");
+		if(num == 0){
+			$(".footer").show();
+			$(".fixed-btn").hide();
+			$(".fixed-page").hide();
+		}
+		if(num == 1){
+			$(".footer").hide();
+			$(".fixed-btn").show();
+			$(".fixed-page").hide();
+		}
+		if(num == 2){
+			$(".footer").hide();
+			$(".fixed-btn").hide();
+			$(".fixed-page").show();
+		}
+	});
+});
+</script>
+</body>
+</html>

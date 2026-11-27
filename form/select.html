@@ -1,0 +1,294 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">选择框</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>原生选择框</h3></div>	
+	
+	<form class="am-form">
+		<div class="am-form-group">
+	        <label for="doc-select-1">下拉多选框</label>
+	        <select id="doc-select-1">
+		        <option value="option1">选项一...</option>
+		        <option value="option2">选项二.....</option>
+		        <option value="option3">选项三........</option>
+	        </select>
+	    </div>
+	</form>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>单选下拉框</h3></div>	
+	
+	<select data-am-selected>
+	 	<option value="a">Apple</option>
+		<option value="b" selected>Banana</option>
+	 	<option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	  	<option value="d" disabled>禁用鸟</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>多选下拉框</h3></div>	
+	
+	<select multiple data-am-selected>
+	  	<option value="a">Apple</option>
+	  	<option value="b">Banana</option>
+	  	<option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>多选下拉框 - 有默认选中项</h3></div>	
+	
+	<select multiple data-am-selected>
+	  	<option value="a">Apple</option>
+	  	<option value="b" selected>Banana</option>
+	  	<option value="o">Orange</option>
+	  	<option value="m" selected>Mango</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>分组多选下拉框</h3></div>	
+	
+	<select multiple data-am-selected>
+	  	<optgroup label="水果">
+		    <option value="a">Apple</option>
+		    <option value="b">Banana</option>
+		    <option value="o">Orange</option>
+		    <option value="m">Mango</option>
+	  	</optgroup>
+	  	<optgroup label="装备">
+		    <option value="phone">iPhone</option>
+		    <option value="im">iMac</option>
+		    <option value="mbp">Macbook Pro</option>
+	  	</optgroup>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>按钮尺寸及颜色</h3></div>
+	
+	<div class="am-form mg-b5">
+		<select data-am-selected="{btnWidth: '40%', btnSize: 'sm', btnStyle: 'secondary'}">
+			<option value="a">Apple</option>
+			<option value="b">Banana</option>
+			<option value="o">Orange</option>
+			<option value="m">Mango</option>
+		</select>
+	</div>	
+	
+	<p class="f14"><span class="text-red">btnWidth</span>: 按钮宽度，数字或者百分比，<span class="text-blue">btnWidth: '50%'</span></p>
+	<p class="f14"><span class="text-red">btnSize</span>: 按钮尺寸，<span class="text-blue">[xl|lg|sm|xs]</span></p>
+	<p class="f14"><span class="text-red">btnStyle</span>: 按钮风格，<span class="text-blue">[primary|secondary|success...]</span></p>	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>限制列表高度</h3></div>	
+	
+	<select data-am-selected="{maxHeight: 100}">
+	    <option value="a">Apple</option>
+	    <option value="b">Banana</option>
+	    <option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	  	<option value="phone">iPhone</option>
+	  	<option value="im">iMac</option>
+	  	<option value="mbp">Macbook Pro</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>上拉选择</h3></div>	
+	
+	<select data-am-selected="{dropUp: 1}">
+	  	<option value="a">Apple</option>
+	  	<option value="b">Banana</option>
+	  	<option value="o">Orange</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>简易搜索</h3></div>	
+	
+	<select data-am-selected="{searchBox: 1}">
+	  	<option value="a">Apple</option>
+	  	<option value="b">Banana</option>
+	  	<option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	  	<option value="phone">iPhone</option>
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>选项验证提示</h3></div>	
+	
+	<select multiple data-am-selected minchecked="2" maxchecked="3" id="demo-maxchecked">
+	  	<option value="a">Apple</option>
+	  	<option value="b">Banana</option>
+	  	<option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	</select>
+	<script>
+	$('#demo-maxchecked').on('checkedOverflow.selected.amui', function() {
+	  alert('最多选择' + this.getAttribute('maxchecked') + '项');
+	});
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>与 Validator 插件结合使用</h3></div>	
+	
+	<form action="" data-am-validator>
+	    <select name="test" data-am-selected required>
+		    <option value=""></option>
+		    <option value="a">Apple</option>
+		    <option value="b">Banana</option>
+		    <option value="o">Orange</option>
+	    </select>
+ 
+	</form>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>（单选）默认选择第一项的问题</h3></div>
+	
+	<select data-am-selected placeholder="选一个撒" id="demo-default-selected">
+	  	<option selected value=""></option>
+	  	<option label="01 - Proprietary" value="01">01 - Proprietary</option>
+	  	<option label="02 - ISBN-10" value="02">02 - ISBN-10</option>		  
+	</select>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>JS 操作 select</h3></div>
+	
+	<select id="js-selected" data-am-selected>
+	  	<option value="a">Apple</option>
+	  	<option value="b" selected>Banana</option>
+	  	<option value="o">Orange</option>
+	  	<option value="m">Mango</option>
+	</select>
+
+	<div class="am-g mg-t15 mg-b10">
+		<button type="button" data-selected="add" class="am-btn am-btn-primary f14">添加选项</button>
+		<button type="button" data-selected="toggle" class="am-btn am-btn-secondary f14">交替 Orange 选中状态</button>
+		<button type="button" data-selected="disable" class="am-btn am-btn-danger f14 mg-t5">交替 Mango 禁用状态</button>
+	</div>
+
+	<div id="js-selected-info"></div>
+	<script type="text/javascript">
+	$(function() {
+	  var $selected = $('#js-selected');
+	  var $o = $selected.find('option[value="o"]');
+	  var $m = $selected.find('option[value="m"]');
+	  var i = 0;
+	
+	  $('[data-selected]').on('click', function() {
+	    var action = $(this).data('selected');
+	
+	    if (action === 'add') {
+	      $selected.append('<option value="o' + i +'">动态插入的选项 ' + i + '</option>');
+	      i++;
+	    }
+	
+	    if (action === 'toggle') {
+	      $o.attr('selected', !$o.get(0).selected);
+	    }
+	
+	    if (action === 'disable') {
+	      $m[0].disabled = !$m[0].disabled;
+	    }
+	
+	    // 不支持 MutationObserver 的浏览器使用 JS 操作 select 以后需要手动触发 `changed.selected.amui` 事件
+	    if (!$.AMUI.support.mutationobserver) {
+	      $selected.trigger('changed.selected.amui');
+	    }
+	  });
+	
+	  $selected.on('change', function() {
+	    $('#js-selected-info').html([
+	      '选中项：<strong class="am-text-danger">',
+	      [$(this).find('option').eq(this.selectedIndex).text()],
+	      '</strong> 值：<strong class="am-text-warning">',
+	      $(this).val(),
+	      '</strong>'
+	    ].join(''));
+	  });
+	});
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>js调用selected</h3></div>	
+	
+	<select class="selectdemo">
+	 	<option value="a">Apple</option>
+		<option value="b" selected>Banana</option>
+	</select>
+	
+	<script type="text/javascript">
+	$('.selectdemo').selected({
+//	    btnWidth: '300px',
+//	    btnSize: 'sm',
+//	    btnStyle: 'primary',
+//	    maxHeight: '100px'
+	  });
+	</script>
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>select选中</h3></div>
+	
+	<p class="text-red">$('select').find('option').eq(1).attr('selected', true);</p>
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

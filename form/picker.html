@@ -1,0 +1,93 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<script src="../amplugins/amazeui-picker/picker.js"></script>
+
+<style>
+.am-selected{
+	width: 30%;
+	margin-right: 2%;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">多级联动选择器</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>普通实例</h3></div>
+	
+	<div class="am-g">
+        <select class="am-select" id="s1" data-am-selected data-am-picker="{next:'#s2',refurl:'../amplugins/amazeui-picker/s2.json?city=%value%'}">
+          <option value="北京">北京</option>
+          <option value="上海">上海</option>
+        </select>
+        <select class="am-select" id="s2" data-am-selected>
+                        
+        </select>             
+    </div> 
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>多级联动</h3></div>
+	
+	<div class="am-g">
+        <select class="am-select" id="s3" data-am-selected data-am-picker="{next:'#s4',refurl:'../amplugins/amazeui-picker/s4.json?city=%value%'}">
+          <option value="第一级">第一级1</option>
+          <option value="第一级2">第一级2</option>
+        </select>
+        <select class="am-select" id="s4" data-am-selected data-am-picker="{next:'#s5',refurl:'../amplugins/amazeui-picker/s5.json?city=%value%'}">
+                        
+        </select> 
+        <select class="am-select" id="s5" data-am-selected>
+                        
+        </select>                        
+    </div>  
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>使用远程数据</h3></div>
+	
+	<div class="am-g">
+        <select class="am-select" id="s6" data-am-selected data-am-picker="{url:'../amplugins/amazeui-picker/s2.json',next:'#s7',refurl:'../amplugins/amazeui-picker/s4.json?city=%value%'}">
+
+        </select>
+        <select class="am-select" id="s7" data-am-selected>
+                        
+        </select>             
+    </div>  
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

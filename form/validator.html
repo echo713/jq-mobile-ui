@@ -1,0 +1,342 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">表单验证</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>HTML5 原生表单验证</h3></div>
+	
+	<form action="" class="am-form">
+	  	<fieldset>
+		    <div class="am-form-group">
+		      <label for="doc-vld-name">用户名：</label>
+		      <input type="text" id="doc-vld-name" minlength="3" placeholder="输入用户名" class="am-form-field" required/>
+		    </div>
+		    <button class="am-btn am-btn-secondary" type="submit">提交</button>
+	  	</fieldset>
+	</form>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>表单验证样式</h3></div>
+	
+	<form class="am-form">
+		<div class="am-form-group am-form-success am-form-icon am-form-feedback">
+		    <input type="text" class="am-form-field" placeholder="验证成功">
+		    <span class="am-icon-check"></span>
+		</div>
+		
+		<div class="am-form-group am-form-warning am-form-icon am-form-feedback">
+		    <input type="text" class="am-form-field" placeholder="验证警告">
+		    <span class="am-icon-warning"></span>
+		</div>
+		
+		<div class="am-form-group am-form-error am-form-icon am-form-feedback">
+		    <input type="text" class="am-form-field" placeholder="验证失败">
+		    <span class="am-icon-times"></span>
+		</div>
+	</form>
+</div>	
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>JS 表单验证</h3></div>
+	
+	<form action="" class="am-form" data-am-validator>
+	    <fieldset>
+		    <div class="am-form-group">
+		      	<label for="doc-vld-name-2">用户名：</label>
+		      	<input type="text" id="doc-vld-name-2" minlength="3" placeholder="输入用户名（至少 3 个字符）" required/>
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label for="doc-vld-email-2">邮箱：</label>
+		      	<input type="email" id="doc-vld-email-2" placeholder="输入邮箱" required/>
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label for="doc-vld-url-2">网址：</label>
+		      	<input type="url" id="doc-vld-url-2" placeholder="输入网址" required/>
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label for="doc-vld-age-2">年龄：</label>
+		      	<input type="number" class=""  id="doc-vld-age-2" placeholder="输入年龄  18-120" min="18" max="120" required />
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label class="am-form-label">爱好：</label>
+		     	<label class="am-checkbox-inline">
+		        	<input type="checkbox" value="橘子" name="docVlCb" minchecked="2" maxchecked="4" required> 橘子
+		     	</label>
+		        <label class="am-checkbox-inline">
+		        	<input type="checkbox" value="苹果" name="docVlCb"> 苹果
+		        </label>
+		        <label class="am-checkbox-inline">
+		        	<input type="checkbox" value="菠萝" name="docVlCb"> 菠萝
+		        </label>
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label>性别： </label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio"  value="" name="docVlGender" required> 男
+		      	</label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio" name="docVlGender"> 女
+		      	</label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio" name="docVlGender"> 其他
+		      	</label>
+		    </div>
+	
+		    <div class="am-form-group">
+		      	<label for="doc-select-1">下拉单选框</label>
+		      	<select id="doc-select-1" required>
+			        <option value="">-=请选择一项=-</option>
+			        <option value="option1">选项一...</option>
+			        <option value="option2">选项二.....</option>
+			        <option value="option3">选项三........</option>
+		      	</select>
+		    </div>
+	
+	    
+		    <div class="am-form-group">
+		      	<label for="doc-vld-ta-2">评论：</label>
+		      	<textarea id="doc-vld-ta-2" minlength="10" maxlength="100"></textarea>
+		    </div>
+	
+	    	<button class="am-btn am-btn-secondary" type="submit">提交</button>
+	    </fieldset>
+    </form>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>底部显示提示信息</h3></div>
+	
+	<form action="" class="am-form" id="doc-vld-msg">
+ 		<fieldset>
+		    <div class="am-form-group">
+		      	<label for="doc-vld-name-2-1">用户名：</label>
+		      	<input type="text" id="doc-vld-name-2-1" minlength="3" placeholder="输入用户名（至少 3 个字符）" required/>
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label for="doc-vld-email-2-1">邮箱：</label>
+		      	<input type="email" id="doc-vld-email-2-1" data-validation-message="自定义提示信息：输入地球上的电子邮箱撒" placeholder="输入邮箱" required/>
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label for="doc-vld-url-2-1">网址：</label>
+		      	<input type="url" id="doc-vld-url-2-1" placeholder="输入网址" required/>
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label for="doc-vld-age-2-1">年龄：</label>
+		      	<input type="number" class=""  id="doc-vld-age-2-1" placeholder="输入年龄  18-120" min="18" max="120" required />
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label class="am-form-label">爱好：</label>
+		      	<label class="am-checkbox-inline">
+		        	<input type="checkbox" value="橘子" name="docVlCb" minchecked="2" maxchecked="4" required> 橘子
+		     	</label>
+		      	<label class="am-checkbox-inline">
+		        	<input type="checkbox" value="苹果" name="docVlCb"> 苹果
+		      	</label>
+		     	<label class="am-checkbox-inline">
+		        	<input type="checkbox" value="菠萝" name="docVlCb"> 菠萝
+		      	</label>
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label>性别： </label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio"  value="" name="docVlGender" required> 男
+		      	</label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio" name="docVlGender"> 女
+		      	</label>
+		      	<label class="am-radio-inline">
+		        	<input type="radio" name="docVlGender"> 其他
+		     	</label>
+		    </div>
+
+		    <div class="am-form-group">
+		      	<label for="doc-select-1-1">下拉单选框</label>
+		      	<select id="doc-select-1-1" required>
+			        <option value="">-=请选择一项=-</option>
+			        <option value="option1">选项一...</option>
+			        <option value="option2">选项二.....</option>
+			        <option value="option3">选项三........</option>
+		   		</select>
+   			</div>   
+
+		    <div class="am-form-group">
+		      	<label for="doc-vld-ta-2-1">评论：</label>
+		      	<textarea id="doc-vld-ta-2-1" minlength="10" maxlength="100"></textarea>
+		    </div>
+
+    		<button class="am-btn am-btn-secondary" type="submit">提交</button>
+  		</fieldset>
+	</form>
+	<script type="text/javascript">
+	$(function() {
+	  $('#doc-vld-msg').validator({
+	    onValid: function(validity) {
+	      $(validity.field).closest('.am-form-group').find('.am-alert').hide();
+	    },
+	
+	    onInValid: function(validity) {
+	      var $field = $(validity.field);
+	      var $group = $field.closest('.am-form-group');
+	      var $alert = $group.find('.am-alert');
+	      // 使用自定义的提示信息 或 插件内置的提示信息
+	      var msg = $field.data('validationMessage') || this.getValidationMessage(validity);
+	
+	      if (!$alert.length) {
+	        $alert = $('<div class="am-alert am-alert-danger"></div>').hide().
+	          appendTo($group);
+	      }
+	
+	      $alert.html(msg).show();
+	    }
+	  });
+	});
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>定义 Tooltip</h3></div>
+	
+	<form action="" class="am-form" id="form-with-tooltip">
+		<fieldset>
+		    <div class="am-form-group">
+		      	<label for="doc-vld-name-2-0">用户名：</label>
+		      	<input type="text" id="doc-vld-name-2-0" minlength="3" placeholder="输入用户名（至少 3 个字符）" required/>
+		    </div>
+		
+		    <div class="am-form-group">
+		      <label for="doc-vld-pwd-1-0">密码：</label>
+		      <input type="password" id="doc-vld-pwd-1-0" placeholder="6 位数字的银行卡密码" pattern="^\d{6}$" required data-foolish-msg="把 IQ 卡密码交出来！"/>
+		    </div>
+		
+		    <button class="am-btn am-btn-secondary" type="submit">提交</button>
+		</fieldset>
+	</form>
+	
+	<script type="text/javascript">
+	$(function() {
+	  var $form = $('#form-with-tooltip');
+	  var $tooltip = $('<div id="vld-tooltip">提示信息！</div>');
+	  $tooltip.appendTo(document.body);
+	
+	  $form.validator();
+	
+	  var validator = $form.data('amui.validator');
+	
+	  $form.on('focusin focusout', '.am-form-error input', function(e) {
+	    if (e.type === 'focusin') {
+	      var $this = $(this);
+	      var offset = $this.offset();
+	      var msg = $this.data('foolishMsg') || validator.getValidationMessage($this.data('validity'));
+	
+	      $tooltip.text(msg).show().css({
+	        left: offset.left + 10,
+	        top: offset.top + $(this).outerHeight() + 10
+	      });
+	    } else {
+	      $tooltip.hide();
+	    }
+	  });
+	});	
+	</script>	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>等值验证 密码验证</h3></div>
+	
+	
+	<form action="" class="am-form" data-am-validator>
+		<fieldset>		    
+		    <div class="am-form-group">
+		        <label for="doc-vld-pwd-1">密码：</label>
+		        <input type="password" id="doc-vld-pwd-1" placeholder="6 位数字的银行卡密码" pattern="^\d{6}$" required/>
+		    </div>
+		
+		    <div class="am-form-group">
+		        <label for="doc-vld-pwd-2">确认密码：</label>
+		        <input type="password" id="doc-vld-pwd-2" placeholder="请与上面输入的值一致" data-equal-to="#doc-vld-pwd-1" required/>
+		    </div>
+		
+		    <button class="am-btn am-btn-secondary" type="submit">提交</button>
+		</fieldset>
+	</form>
+</div>
+
+<!--<div class="info2 mg-t15">
+	<div class="stitle"><h3>HTML5 原生表单验证</h3></div>
+	
+	<form action="" class="am-form" id="your-form">
+	    <fieldset>
+		    <div class="am-form-group">
+		      	<label for="doc-vld-name-2">用户名：</label>
+		      	<input type="text" id="doc-vld-name-2" minlength="3" placeholder="输入用户名（至少 3 个字符）" required/>
+		    </div>
+		</fieldset>
+    </form>
+    
+    <script type="text/javascript">
+	$(function() {
+	  $('#your-form').validator(options);
+	});
+    </script>
+	
+</div>-->
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>验证注意</h3></div>
+	
+	<p class="f14"><span class="text-red">checkbox/radio</span> 务必添加<span class="text-red"> name</span> 属性，否则无法正常工作；</p>
+	<p class="f14"><span class="text-red">input type="number"</span> 输入非数字字符时返回值为空字符串 <span class="text-red">""</span>；</p>
+	<p class="f14">浏览器默认选中下拉单选框的第一项，使用时需将第一项的值设置为空 <span class="text-red">value=""</span>。</p>
+	<p class="f14 mg-t10">带区号的电话号码：<span class="text-red">/^(\d{3}-|\d{4}-)(\d{8}|\d{7})$/</span></p>
+	<p class="f14">匹配中文字符： <span class="text-red">/[\u4e00-\u9fa5]/</span></p>
+	<p class="f14">国内邮政编码： <span class="text-red">/^\d{6}$/</span></p>
+	<p class="f14">国内手机号码： <span class="text-red">/^1((3|5|8){1}\d{1}|70)\d{8}$/ </span>（匹配 13x/15x/18x/170 号段，如有遗漏请自行添加）</p>
+</div>
+</section>
+
+</body>
+</html>

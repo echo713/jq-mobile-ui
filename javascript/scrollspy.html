@@ -1,0 +1,138 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+	
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">滚动侦测</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>使用演示</h3></div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-primary" data-am-scrollspy="{animation: 'fade'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">我于杀戮之中盛放，一如黎明中的花朵</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-secondary" data-am-scrollspy="{animation: 'scale-up'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">我们要怎样进行这令人愉悦的折磨呢？</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-success" data-am-scrollspy="{animation: 'scale-down'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">时间 不在于你拥有多少 而在于你 怎样使用</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-warning" data-am-scrollspy="{animation: 'slide-top'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">恕瑞玛，你的皇帝回来了</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-danger" data-am-scrollspy="{animation: 'slide-bottom'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">规则 就是用来打破的</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-primary" data-am-scrollspy="{animation: 'slide-right'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">知识，来源于分解</div>
+		</div>
+	</div>
+	
+	<div class="am-g">
+		<div class="am-panel am-panel-secondary" data-am-scrollspy="{animation: 'slide-left'}">
+			<div class="am-panel-hd">Fade</div>
+			<div class="am-panel-bd">人 终有一死 而有些人则需要一点小小的帮助</div>
+		</div>
+	</div>
+	
+	<ul class="am-avg-sm-2 am-thumbnails">
+		<li>
+			<div class="am-panel am-panel-success" data-am-scrollspy="{animation: 'fade'}">
+				<div class="am-panel-hd"> delay: 0</div>
+				<div class="am-panel-bd">执子之魂 与子共生</div>
+			</div>
+		</li>
+		
+		<li>
+			<div class="am-panel am-panel-warning" data-am-scrollspy="{animation: 'fade' , delay: 300}">
+				<div class="am-panel-hd"> delay: 300</div>
+				<div class="am-panel-bd">无形之刃 最为致命</div>
+			</div>
+		</li>
+		
+		<li>
+			<div class="am-panel am-panel-danger" data-am-scrollspy="{animation: 'fade' , delay: 600}">
+				<div class="am-panel-hd"> delay: 600</div>
+				<div class="am-panel-bd">我命由我 不由天</div>
+			</div>
+		</li>
+		
+		<li>
+			<div class="am-panel am-panel-primary" data-am-scrollspy="{animation: 'fade' , delay: 900}">
+				<div class="am-panel-hd"> delay: 900</div>
+				<div class="am-panel-bd">今晚 猎个痛快！</div>
+			</div>
+		</li>
+		
+	</ul>
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>js调用</h3></div>
+	
+	<div class="am-panel am-panel-primary" id="my-scrollspy">
+  		<div class="am-panel-hd">一轮新月 正在冉冉升起</div>
+ 		<div class="am-panel-bd">为了更美好的明天而战</div>
+	</div>
+	<script>
+	$(function() {
+	  $('#my-scrollspy').scrollspy({
+	    animation: 'slide-left',
+	    delay: 500
+	  })
+	});
+	</script>
+</div>	
+</section>
+
+</body>
+</html>

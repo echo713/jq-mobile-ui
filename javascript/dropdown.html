@@ -1,0 +1,121 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">下拉</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15 ">
+	<div class="stitle"><h3>下拉列表</h3></div>
+	
+	<div class="am-dropdown" data-am-dropdown>
+	    <button class="am-btn am-btn-primary am-dropdown-toggle" data-am-dropdown-toggle>下拉列表 <span class="am-icon-caret-down"></span></button>
+	    <ul class="am-dropdown-content">
+		    <li class="am-dropdown-header">标题</li>
+		    <li><a href="#">快乐的方式不只一种</a></li>
+		    <li class="am-active"><a href="#">最荣幸是</a></li>
+		    <li><a href="#">谁都是造物者的光荣</a></li>
+		    <li class="am-disabled"><a href="#">就站在光明的角落</a></li>
+		    <li class="am-divider"></li>
+		    <li><a href="#">天空海阔 要做最坚强的泡沫</a></li>
+	    </ul>
+	</div>
+	
+</div>
+
+
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>下拉列表</h3></div>
+	
+	<div class="am-dropdown" data-am-dropdown>
+	    <button class="am-btn am-btn-success am-dropdown-toggle">Dropdown <span class="am-icon-caret-down"></span></button>
+	    <div class="am-dropdown-content">
+		    <h2>I am what I am</h2>
+		    <p>多么高兴 在琉璃屋中快乐生活
+		            对世界说 甚么是光明和磊落
+		           我就是我 是颜色不一样的烟火
+	        </p>
+	    </div>
+	</div>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>宽度适应</h3></div>
+	
+	<div id="doc-dropdown-justify">
+	    <div class="am-dropdown" data-am-dropdown="{justify: '#doc-dropdown-justify'}">
+		    <button class="am-btn am-btn-success am-dropdown-toggle">宽度适应下拉 <span class="am-icon-caret-down"></span></button>
+		    <div class="am-dropdown-content">
+		      <h2>I am what I am</h2>
+		      <p>
+		        多么高兴 在琉璃屋中快乐生活
+		        对世界说 甚么是光明和磊落
+		        我就是我 是颜色不一样的烟火
+		      </p>
+		    </div>
+	    </div>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15 ">
+	<div class="stitle"><h3>下拉列表</h3></div>
+	
+	<div id="doc-dropdown-justify-js">
+	    <div class="am-dropdown" id="doc-dropdown-js">
+		    <button class="am-btn am-btn-danger am-dropdown-toggle">通过 JS 调用 <span class="am-icon-caret-down"></span></button>
+		    <div class="am-dropdown-content">...</div>
+	    </div>
+	</div>
+	
+	<script>
+	  $(function() {
+	    $('#doc-dropdown-js').dropdown({justify: '#doc-dropdown-justify-js'});
+	  });
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>上拉列表</h3></div>
+	
+	<div class="am-dropdown am-dropdown-up" data-am-dropdown>
+	    <button class="am-btn am-btn-danger am-dropdown-toggle" data-am-dropdown-toggle>上拉列表 <span class="am-icon-caret-up"></span></button>
+		<ul class="am-dropdown-content">
+		    <li><a href="#">天空海阔 要做最坚强的泡沫</a></li>
+		</ul>
+	</div>
+</div>
+
+</section>
+
+</body>
+</html>

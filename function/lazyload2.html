@@ -1,0 +1,66 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<script src="../amplugins/amazeui-echo/echo.js"></script>
+<style>
+img {
+  display: block;
+  background: url(loading.gif) no-repeat center center;
+  width: 100%;
+  opacity: 0;
+  animation-duration: .3s !important;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">图片懒加载</span>   
+    <a href="lazyload.html" class="btn-right"><i class="am-icon-retweet"></i></a>
+</header>
+
+<section class="content">
+	
+<div class="info2">
+	<img class="am-img-thumbnail" src="blank.gif" data-echo="../img/a1.jpg" alt=""/>
+	<p>这是一篇情节简单的故事，“我”和樱子在一个雨天去寄信，内容正是“我”告诉母亲打算和樱子结婚的消息。然而为了寄出这封信，樱子付出了生命的代价，突如其来的车祸把“我”从幸福的山顶拉回到痛苦的深渊。文章没有正面描绘“我”悲痛的心情，但字里行间读者不难读出来。事情已经过去好久，但“我”又站在樱子出事的地点，茫然无助，泪水充盈，眼前闪现的仍是当时的情景：樱子过马路去寄信，她像一只蝴蝶一样飘落在湿冷的街面。如同电影镜头一样不断闪回并永远定格在那一刻。文中的语句既含蓄又深沉，让人读了为之动心，如“虽然是春天，好像已是秋深了”，心情之悲凉可想而知：“这时她只离我五公尺，竟是那么遥远”，生死界线永远无法逾越：“为什么呢？只带一把雨伞？”痛悔之意跃然纸上：“更大的雨点溅在我的眼镜上，溅到我的生命里来。”心中的泪永没有停止。“其实雨下得并不大，却是一生一世中最大的一场雨。”人生中最大的打击，永恒的爱情，永远的蝴蝶。</p>
+	
+</div>
+
+
+</section>
+
+<script>
+  echo.init({
+    callback: function(element, op) {
+      if (op === 'load') {
+        $(element).scrollspy({animation:'fade'});
+      }
+      console.log(element, 'has been', op + 'ed')
+    }
+  });
+</script>
+
+</body>
+</html>

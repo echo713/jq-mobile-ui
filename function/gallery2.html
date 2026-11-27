@@ -1,0 +1,119 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">图片放大</span>    
+</header>
+
+<section class="content">
+<div class="info2 bgc-white">
+	<ul class="am-nav am-nav-pills am-nav-justify tabnav">
+	    <li><a href="gallery.html">画廊1</a></li>
+	  	<li class="am-active"><a href="gallery2.html">画廊2</a></li>
+	</ul>	
+</div>	
+
+<div class="info2 mg-t15">
+	<ul class="am-avg-sm-2 imglist1" id="Gallery">
+		<li><a href="javascript:;"><img src="../img/a1.jpg" data-w="320" data-h="240"><p>哈哈哈</p></a></li>
+		<li><a href="javascript:;"><img src="../img/a2.jpg" data-w="320" data-h="240"><p>嘿嘿嘿</p></a></li>
+		<li><a href="javascript:;"><img src="../img/a3.jpg" data-w="320" data-h="240"><p>哦哦哦</p></a></li>
+		<li><a href="javascript:;"><img src="../img/a4.jpg" data-w="320" data-h="240"><p>啦啦啦</p></a></li>
+	</ul>
+	
+</div>
+
+<!-- 下面是相册切换的必备代码 -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+	<div class="pswp__bg"></div>
+	<div class="pswp__scroll-wrap">
+		<div class="pswp__container">
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+		</div>
+		<div class="pswp__ui pswp__ui--hidden">
+			<div class="pswp__top-bar">
+				<div class="pswp__counter"></div>
+				<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+				<button class="pswp__button pswp__button--share" title="Share"></button>
+				<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+				<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+				<div class="pswp__preloader">
+					<div class="pswp__preloader__icn">
+						<div class="pswp__preloader__cut">
+							<div class="pswp__preloader__donut"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+				<div class="pswp__share-tooltip"></div>
+			</div>
+			<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button>
+			<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)"></button>
+			<div class="pswp__caption">
+				<div class="pswp__caption__center"></div>
+			</div>
+		</div>
+	</div>
+</div>
+</section>
+
+<link rel="stylesheet" type="text/css" href="../plugins/photoswipe/photoswipe.css" />
+<link rel="stylesheet" type="text/css" href="../plugins/photoswipe/default-skin/default-skin.css" />
+<script src="../plugins/photoswipe/photoswipe.js" type="text/javascript" charset="utf-8"></script>
+<script src="../plugins/photoswipe/photoswipe-ui-default.js" type="text/javascript" charset="utf-8"></script>
+
+<script type="text/javascript">
+	var openPhotoSwipe = function() {
+		var pswpElement = document.querySelectorAll('.pswp')[0];
+		var items = [];
+		$("#Gallery img").each(function() {
+			var obj = {
+				src: $(this).attr("src"),
+				w: $(this).data("w"),
+				h: $(this).data("h")
+			}
+			items.push(obj);
+		})
+		var options = {
+			history: false,
+			focus: false,
+			showAnimationDuration: 0,
+			hideAnimationDuration: 0
+		};
+		var gallery = new PhotoSwipe(pswpElement, PhotoSwipeUI_Default, items, options);
+		gallery.init();
+	};
+	$("#Gallery").click(function() {
+		openPhotoSwipe();
+	})
+</script>
+</body>
+</html>

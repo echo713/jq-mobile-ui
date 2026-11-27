@@ -1,0 +1,198 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">单/复选框</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>默认选框</h3></div>
+	
+	<form class="am-form">
+		<div class="am-radio">
+		    <label>
+		        <input type="radio" name="doc-radio-1" value="option1" checked>
+		        单选框 - 选项1
+		    </label>
+	    </div>
+
+	    <div class="am-radio">
+		    <label>
+		        <input type="radio" name="doc-radio-1" value="option2">
+		        单选框 - 选项2
+		    </label>
+	    </div>
+    
+		<div class="am-form-group">
+	        <label class="am-checkbox-inline">
+	        	<input type="checkbox" value="option1"> 选我
+	        </label>
+	        <label class="am-checkbox-inline">
+	        	<input type="checkbox" value="option2"> 同时可以选我
+	        </label>
+	        <label class="am-checkbox-inline">
+	       	 <input type="checkbox" value="option3"> 还可以选我
+	        </label>
+	    </div>
+	</form>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>ucheck选框</h3></div>
+
+	<div class="am-cf">
+		<div class="am-u-sm-6">
+			<label class="am-checkbox am-secondary">
+  				<input type="checkbox" value="" data-am-ucheck> 没有选中
+			</label>
+			
+			<label class="am-checkbox am-success">
+  				<input type="checkbox" checked="checked" value="" data-am-ucheck checked>已选中
+			</label>
+		</div>
+	
+		<div class="am-u-sm-6">
+			<label class="am-radio am-warning">
+  				<input type="radio" name="radio" value="" data-am-ucheck> 未选中
+			</label>
+			
+			<label class="am-radio am-danger">
+  				<input type="radio" name="radio" value="" data-am-ucheck checked> 已选中
+			</label>
+		</div>
+	</div>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>行内排列</h3></div>
+	
+	<div class="am-form-group">
+	    <h3>装备</h3>
+	    <label class="am-checkbox-inline">
+	   	 	<input type="checkbox"  value="" data-am-ucheck> iPhone
+	    </label>
+	    <label class="am-checkbox-inline">
+	    	<input type="checkbox"  value="" data-am-ucheck> iMac
+	    </label>
+	    <label class="am-checkbox-inline">
+	    	<input type="checkbox"  value="" data-am-ucheck> Macbook
+	    </label>
+	</div>
+
+	<div class="am-form-group">
+	    <h3>性别</h3>
+	    <label class="am-radio-inline">
+	    	<input type="radio" name="radio10" value="male" data-am-ucheck checked=""> 男
+	    </label>
+	    <label class="am-radio-inline">
+	    	<input type="radio" name="radio10" value="female" data-am-ucheck> 女
+	    </label>
+	    <label class="am-radio-inline">
+	    	<input type="radio" name="radio10" value="pig" data-am-ucheck> 人妖
+	    </label>
+	</div>
+</div>	
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>ucheck选框js方法</h3></div>
+	
+	<p><span class="text-red">$().uCheck('check')</span>: 选中</p>
+	<p><span class="text-red">$().uCheck('uncheck')</span>: 取消选中</p>
+	<p><span class="text-red">$().uCheck('toggle')</span>: 切换选中状态</p>
+	<p><span class="text-red">$().uCheck('disable')</span>: 禁用</p>
+	<p><span class="text-red">$().uCheck('enable')</span>: 启动</p>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>js调用ucheck</h3></div>
+		<label class="am-checkbox am-secondary">
+			<input type="checkbox" value="" class="checkbox1" > 成咯
+		</label>
+			
+		<script type="text/javascript">
+			$(function() {
+			  $('.checkbox1').uCheck();
+			});
+		</script>
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>结合表单验证插件</h3></div>
+	
+	
+	<form class="am-form am-cf" data-am-validator>
+  		<div class="am-form-group am-u-sm-6">
+	    	<h3>装备<sup class="am-text-danger">*</sup> （至少 2 项，至多 4 项）</h3>
+		    <label class="am-checkbox">
+		      	<input type="checkbox" name="cbx" value="ip" data-am-ucheck required minchecked="2" maxchecked="4"> iPhone
+		    </label>
+		    
+		    <label class="am-checkbox">
+		      	<input type="checkbox" name="cbx" value="im" data-am-ucheck> iMac
+		    </label>
+		    
+		    <label class="am-checkbox">
+		      	<input type="checkbox" name="cbx" value="mbp" data-am-ucheck> Macbook Pro
+		    </label>
+		    
+		    <label class="am-checkbox">
+		      	<input type="checkbox" name="cbx" value="sf" data-am-ucheck> 苏菲·麻索
+		    </label>
+		    
+		    <label class="am-checkbox">
+		      	<input type="checkbox" name="cbx" value="sur" data-am-ucheck> Surface
+		    </label>
+    	</div>
+
+  		<div class="am-form-group am-u-sm-6">
+    		<h3>性别 <sup class="am-text-danger">*</sup></h3>
+		    <label class="am-radio">
+		      	<input type="radio" name="radio10" value="male" data-am-ucheck required> 男
+		    </label>
+		    
+		    <label class="am-radio">
+		      	<input type="radio" name="radio10" value="female" data-am-ucheck> 女
+		    </label>
+		    <label class="am-radio">
+		      	<input type="radio" name="radio10" value="pig" data-am-ucheck> 人妖
+		    </label>
+    	<div>  
+    		
+	</form>
+	
+</div>
+
+
+</section>
+
+</body>
+</html>

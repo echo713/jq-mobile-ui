@@ -1,0 +1,77 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">弹出框</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>点击显示</h3></div>
+	
+	<button class="am-btn am-btn-primary" data-am-popover="{content: '瞅你咋地'}">你愁啥</button>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>颜色/尺寸</h3></div>
+	
+	<button class="am-btn am-btn-primary f14" data-am-popover="{theme: 'primary', content: '常伴吾生'}">
+		死亡如风
+	</button>
+
+	<button class="am-btn am-btn-danger f14" data-am-popover="{theme: 'danger sm', content: '骑士归来之时'}">
+		断剑重铸之日
+	</button>
+
+	<button class="am-btn am-btn-warning f14" data-am-popover="{theme: 'warning lg', content: '唯剑作伴'}">
+	 	长路漫漫
+	</button>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>js 调用</h3></div>
+	
+	<button class="am-btn am-btn-success" id="my-popover">我有两把枪</button>
+	
+	<script type="text/javascript">
+	$(function() {
+	  $('#my-popover').popover({
+	    content: '一把叫射，另一把叫…啊'
+	  })
+	});
+	</script>
+</div>
+
+
+</section>
+
+</body>
+</html>

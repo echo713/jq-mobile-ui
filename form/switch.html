@@ -1,0 +1,107 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-switch/switch.css">
+<script src="../amplugins/amazeui-switch/switch.js"></script>
+</head>
+
+<body>
+	
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">开关</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>普通示例</h3></div>
+	
+	<div class="am-g">
+        <input type="checkbox" class="am-switch" />
+      	<input type="checkbox" class="am-switch" checked />
+    </div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>简洁模式</h3></div>
+	
+	<div class="am-g">
+        <input type="checkbox" class="am-switch am-switch-mini" />
+        <input type="checkbox" class="am-switch am-switch-mini" checked />
+    </div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>多主题</h3></div>
+	
+	<div class="am-g">
+        <input type="checkbox" class="am-switch am-switch-default" checked />
+        <input type="checkbox" class="am-switch am-switch-secondary" checked />
+        <input type="checkbox" class="am-switch am-switch-success" checked />
+        <input type="checkbox" class="am-switch am-switch-warning" checked />
+        <input type="checkbox" class="am-switch am-switch-danger" checked /> 
+    </div>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>形状</h3></div>
+	
+	<div class="am-g">
+        <input type="checkbox" class="am-switch am-round am-switch-default" checked />
+        <input type="checkbox" class="am-switch am-round am-switch-secondary" checked />
+        <input type="checkbox" class="am-switch am-round am-switch-success" checked />
+        <input type="checkbox" class="am-switch am-round am-switch-warning" checked />
+        <input type="checkbox" class="am-switch am-round am-switch-danger" checked /> 
+    </div>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>简洁模式</h3></div>
+	
+	<div class="am-g">
+        <button class="am-btn am-btn-default" id="insert">插入</button>   
+    
+		<div class="am-g mg-t20" id="content" >
+
+        </div>
+	</div>
+	
+</div>
+<script type="text/javascript">
+  $(function(){
+    $("#insert").click(function(){
+      $switch=$('<input type="checkbox" class="am-switch am-switch-default" checked />');
+      $("#content").append($switch);
+      $switch.switch();
+    });
+  });
+</script>
+
+</section>
+
+</body>
+</html>

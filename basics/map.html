@@ -1,0 +1,227 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<style type="text/css">
+.map{
+	width: 100%;
+	height: 300px;
+	position: relative;
+	font-size: 0.14rem;
+}	
+.baidumap{
+	width: 92%;
+	margin: 0 auto;
+}
+</style>
+
+<!-- 高德地图 -->
+<link rel="stylesheet" href="https://cache.amap.com/lbs/static/main1119.css"/>
+<script type="text/javascript" src="http://webapi.amap.com/maps?v=1.4.2&key=a26271caa073b05146f4d1b2015a2d2f&plugin=AMap.Walking"></script>
+<script type="text/javascript" src="https://cache.amap.com/lbs/static/addToolbar.js"></script>
+<!-- 高德地图 -->
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">地图</span>    
+</header>
+
+<section class="content">
+	
+<div class="bgc-white mg-t15 pd-b20">
+	<div class="pd-lr15 pd-t10"><div class="stitle"><h3>百度地图</h3></div></div>
+	
+	<div id="baidumap" class="map baidumap" ></div>
+	
+</div>
+
+<div class="bgc-white mg-t15 pd-b20">
+	<div class="pd-lr15 pd-t10"><div class="stitle"><h3>百度地图2</h3></div></div>
+	
+	<div id="baidumap2" class="map baidumap" ></div>
+
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>高德地图</h3></div>
+	
+	<div id="gaodemap" class="map" ></div>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20 mg-b20">
+    <div class="stitle"><h3>腾讯地图</h3></div>
+    
+    <div id="txmap" class="map" ></div>
+    
+</div>
+
+
+</section>
+
+<!--百度地图1-->
+<script type="text/javascript" src="http://api.map.baidu.com/api?v=2.0&ak=67jMQ5DmYTe1TLMBKFUTcZAR"></script>
+<!-- <script type="text/javascript" src="http://api.map.baidu.com/getscript?v=2.0&ak=NPc1Xi9065Cu0yVDGozAzoQ78k20fWsr"></script> -->
+
+<script type="text/javascript">
+    $(function () {
+        ShowMap('120.926668,30.846596', '恒利购物广场', '嘉兴市嘉善县魏塘镇中山西路118号', 'xxx', 'xxx', '20');
+    })
+    
+    function ShowMap(zuobiao, name, addrsee, phone, chuanzhen, zoom) {
+        var arrzuobiao = zuobiao.split(',');
+        var map = new BMap.Map("baidumap");
+        map.centerAndZoom(new BMap.Point(arrzuobiao[0], arrzuobiao[1]), zoom);
+        map.addControl(new BMap.NavigationControl());
+        var marker = new BMap.Marker(new BMap.Point(arrzuobiao[0], arrzuobiao[1]));
+        map.addOverlay(marker);
+        var infoWindow = new BMap.InfoWindow('<p style="color: #bf0008;font-size:16px;">' + name + '</p><p>地址：' + addrsee + '</p><p>电话：' + phone + '</p><p>传真：' + chuanzhen + '</p>');
+        marker.addEventListener("click", function () {
+            this.openInfoWindow(infoWindow);
+        });
+        marker.openInfoWindow(infoWindow);
+    }
+</script>
+<!--百度地图1-->
+
+<!--百度地图2-->
+<script type="text/javascript">
+var map = new BMap.Map("baidumap2");  //创建地图实例
+var point = new BMap.Point(120.934342,30.824472);  //创建点坐标
+map.centerAndZoom(point, 17);  //初始化地图，设置中心点坐标和地图级别
+var marker = new BMap.Marker(point);  // 创建标注
+map.addOverlay(marker); // 将标注添加到地图中
+map.enableScrollWheelZoom(); //滚轮缩放
+map.addControl(new BMap.NavigationControl());  // 添加平移缩放控件  右下角地图导航
+map.addControl(new BMap.ScaleControl());      // 添加比例尺控件     右下角地图导航
+map.addControl(new BMap.OverviewMapControl());  //添加缩略地图控件  右下角地图导航
+
+
+var sContent =
+"<span style='padding:0px 0px 0.05rem 0px; font-size:0.16rem;color:#2755C0;'><b>嘉善万联城</b><br /></span>" + 
+"<span style='margin:0; padding:0px; line-height:0.15rem; font-size:0.12rem;'>地址:地址地址地址地址 <br />电话：000000000<br /></span>";
+var infoWindow = new BMap.InfoWindow(sContent);  // 创建信息窗口对象
+marker.addEventListener("click", function(){                                        
+   this.openInfoWindow(infoWindow);  //图片加载完毕重绘infowindow
+});
+
+
+var menu = new BMap.ContextMenu();  // 右键菜单
+var txtMenuItem = [
+        {
+            text:'放大',
+            callback:function(){map.zoomIn()}
+        },
+        {
+            text:'缩小',
+            callback:function(){map.zoomOut()}
+        },
+        {
+            text:'放置到最大级',
+            callback:function(){map.zoomTo(18)}
+        },
+        {
+            text:'查看全国',
+            callback:function(){map.zoomTo(4)}
+        },
+        {
+            text:'在此添加标注',
+            callback:function(p){
+                var mark = new BMap.Marker(p), px = map.pointToPixel(p);
+                map.addOverlay(mark);
+            }
+        }
+    ];
+ 
+ 
+    for(var i=0; i < txtMenuItem.length; i++){
+        menu.addItem(new BMap.MenuItem(txtMenuItem[i].text,txtMenuItem[i].callback,100));
+        if(i==1 || i==3) {
+            menu.addSeparator();
+        }
+    }
+map.addContextMenu(menu);
+</script>
+<!--百度地图2-->
+
+<!-- 高德地图 -->
+<script type="text/javascript">
+    var map = new AMap.Map("gaodemap", {
+        resizeEnable: true,
+        center: [116.397428, 39.90923],//地图中心点
+        zoom: 13 //地图显示的缩放级别
+    });
+    //步行导航
+    var walking = new AMap.Walking({
+        map: map,
+        // panel: "panel"
+    }); 
+    //根据起终点坐标规划步行路线
+    walking.search([116.399028, 39.845042], [116.436281, 39.880719]);
+</script>
+<!-- 高德地图 -->
+
+<!-- 腾讯地图 -->
+<script charset="utf-8" src="https://map.qq.com/api/js?v=2.exp&key=7LVBZ-LDH3S-PXSOG-6XRG5-APHYH-JVBIS"></script>
+
+<!-- <script>
+ window.onload = function() {
+    function init() {
+        var map = new qq.maps.Map(document.getElementById("txmap"), {
+            // 地图的中心地理坐标。
+            // WJUBZ-O4UCW-AJSRQ-O7TUV-6LXIK-75F3Y
+            center: new qq.maps.LatLng(30.830475,120.926031)
+        });
+    }
+    init();//调用地图初始化函数
+}
+</script> -->
+
+<script>
+function init() {
+  var myLatlng = new qq.maps.LatLng(30.830475,120.926031);
+  var myOptions = {
+    zoom: 18,
+    center: myLatlng,
+    mapTypeId: qq.maps.MapTypeId.ROADMAP
+  }
+  var map = new qq.maps.Map(document.getElementById("txmap"), myOptions);
+}
+ 
+function loadScript() {
+  var script = document.createElement("script");
+  script.type = "text/javascript";
+  script.src = "https://map.qq.com/api/js?v=2.exp&key=7LVBZ-LDH3S-PXSOG-6XRG5-APHYH-JVBIS&callback=init";
+  // WJUBZ-O4UCW-AJSRQ-O7TUV-6LXIK-75F3Y
+  document.body.appendChild(script);
+}
+ 
+window.onload = loadScript;    
+</script>
+<!-- 腾讯地图 -->
+
+</body>
+</html>

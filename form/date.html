@@ -1,0 +1,81 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">时间选择</span>    
+</header>
+
+<section class="content">
+
+<div class="info2">
+    <ul class="am-nav am-nav-pills am-nav-justify tabnav">
+        <li class="am-active"><a href="date.html">barrati</a></li>
+        <li><a href="rolldate.html">rolldate</a></li>
+    </ul>
+</div>
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>选择时间</h3></div>
+	
+    <input type="text" class="am-form-field" id="date" placeholder="选择时间">
+    	
+</div>
+
+
+</section>
+
+<script src="../plugins/jquery.date/jquery.date.js"></script>
+<script>
+    $.date('#date');
+</script>
+
+<!-- <script>
+$(function() {
+    function ratingEnable() {
+        
+
+        $('#example-fontawesome').barrating({
+            theme: 'fontawesome-stars',
+            showSelectedRating: false
+        });
+
+                       
+    }
+
+    function ratingDisable() {
+        $('select').barrating('destroy');
+    }
+
+   
+
+    ratingEnable();
+});
+</script> -->
+
+</body>
+</html>

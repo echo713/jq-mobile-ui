@@ -1,0 +1,208 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" type="text/css" href="../amplugins/amazeui-chosen/chosen.css" />
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">选择下拉框</span>    
+</header>
+
+<section class="content">
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>选中、禁用属性的单选框</h3></div>
+	
+	<select data-placeholder="Your Favorite Type of Bear"  class="chosen-select wdh-100p" tabindex="7">
+	  	<option value=""></option>
+	  	<option>American Black Bear</option>
+	  	<option>Asiatic Black Bear</option>
+	  	<option>Brown Bear</option>
+	  	<option>Giant Panda</option>
+	  	<option selected>Sloth Bear</option>
+	  	<option disabled>Sun Bear</option>
+	  	<option>Polar Bear</option>
+	  	<option disabled>Spectacled Bear</option>
+	</select>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>选中、禁用属性的多选框</h3></div>
+	
+	<select data-placeholder="Your Favorite Types of Bear"  multiple class="chosen-select wdh-100p" tabindex="8">
+	  	<option value=""></option>
+	  	<option>American Black Bear</option>
+	  	<option>Asiatic Black Bear</option>
+	  	<option>Brown Bear</option>
+	  	<option>Giant Panda</option>
+	  	<option selected>Sloth Bear</option>
+	  	<option disabled>Sun Bear</option>
+	  	<option selected>Polar Bear</option>
+	  	<option disabled>Spectacled Bear</option>
+	</select>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>隐藏搜索框</h3></div>
+	
+	<select data-placeholder="Your Favorite Type of Bear"  class="chosen-select-no-single wdh-100p" tabindex="9">
+	  	<option value=""></option>
+	  	<option>American Black Bear</option>
+	  	<option>Asiatic Black Bear</option>
+	  	<option>Brown Bear</option>
+	  	<option>Giant Panda</option>
+	  	<option selected disabled>Sloth Bear</option>
+	  	<option disabled>Sun Bear</option>
+	  	<option selected disabled>Paddington Bear</option>
+	  	<option selected>Polar Bear</option>
+	  	<option disabled>Spectacled Bear</option>
+	</select>
+	
+	<!--<script type="text/javascript">
+		$('.chosen-select').chosen({disable_search_threshold: 10});
+	</script>-->
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>设置默认占位文字</h3></div>
+	
+	<select class="chosen-select wdh-100p" data-placeholder="我是占位文字">
+	  	<option></option>
+	  	<option value="">天空海阔 要做最坚强的泡沫</option>
+	  	<option value="">我喜欢我 让蔷薇开出一种结果</option>
+	  	<option value="">孤独的沙漠里</option>
+	</select>
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>设置没有搜到结果时显示的文字</h3></div>
+	
+	<select data-placeholder="Type &apos;C&apos; to view"  class="chosen-select-no-results wdh-100p" tabindex="10">
+	  	<option value=""></option>
+	  	<option>American Black Bear</option>
+	  	<option>Asiatic Black Bear</option>
+	  	<option>Brown Bear</option>
+	  	<option>Giant Panda</option>
+	  	<option>Sloth Bear</option>
+	  	<option>Sun Bear</option>
+	  	<option>Polar Bear</option>
+	  	<option>Spectacled Bear</option>
+	</select>
+	
+	<!--<script type="text/javascript">
+		$('.chosen-select').chosen({
+		  no_results_text: '木有找到匹配的项！'
+		});
+	</script>-->
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>刷新 Chosen</h3></div>
+	
+	<select id="update-chosen" class="chosen-select" data-placeholder="动态改变 option 演示" style="width:350px;">
+	  	<option></option>
+	  	<option value="1">天空海阔</option>
+	  	<option value="2">要做最坚强的泡沫</option>
+	  	<option value="3">我喜欢我</option>
+	  	<option value="5">让蔷薇开出一种结果</option>
+	  	<option value="4">孤独的沙漠里</option>
+	</select>
+	
+	<button id="chosen-add" type="button" class="am-btn am-btn-primary mg-t10">添加一个选项</button>
+
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>Label 标签</h3></div>
+	
+	<label for="multiple-label-example">点击选择多选框：</label>
+	
+	<select data-placeholder="Your Favorite Types of Bear" multiple class="chosen-select" style="width:350px;" tabindex="18" id="multiple-label-example">
+	  <option value=""></option>
+	  <option>American Black Bear</option>
+	  <option>Asiatic Black Bear</option>
+	  <option>Brown Bear</option>
+	  <option selected>Giant Panda</option>
+	  <option>Sloth Bear</option>
+	  <option>Sun Bear</option>
+	  <option>Polar Bear</option>
+	  <option>Spectacled Bear</option>
+	</select>
+</div>
+
+<div class="info2 mg-t15 mg-b80">
+	<div class="stitle"><h3>多选框</h3></div>
+	
+	<select data-placeholder="Type &apos;C&apos; to view" style="width:350px;" multiple class="chosen-select-no-results" tabindex="11">
+	  	<option value=""></option>
+	  	<option>American Black Bear</option>
+	  	<option>Asiatic Black Bear</option>
+	  	<option>Brown Bear</option>
+	</select>
+	
+	<!--<script type="text/javascript">
+		$('.chosen-select').chosen({
+		  max_selected_options: 5   //最多选择多少项目
+		});
+	</script>-->
+	
+	<!--<script type="text/javascript">
+		$('#form_field').chosen().change(...);
+	</script>-->
+</div>
+
+</section>
+
+<script src="../amplugins/amazeui-chosen/chosen.js" type="text/javascript" charset="utf-8"></script>	
+<script type="text/javascript">
+  var config = {
+    '.chosen-select'           : {},
+    '.chosen-select-deselect'  : {allow_single_deselect: true},
+    '.chosen-select-no-single' : {disable_search_threshold:10},
+    '.chosen-select-no-results': {
+      no_results_text:'木有匹配的项目!'
+    },
+    '.chosen-select-width'     : {width:"95%"}
+  };
+  for (var selector in config) {
+    $(selector).chosen(config[selector]);
+  }
+</script>
+
+<script type="text/javascript">
+	var $select = $('#update-chosen');
+	var i = 0;
+	$('#chosen-add').on('click', function() {
+	  $select.append('<option>动态插入的选项 '+ i +'</option>');
+	  i++;
+	
+	  // 关键点：触发 select 的 `chosen:updated` 事件
+	  $select.trigger('chosen:updated');
+	});
+	</script>
+</body>
+</html>

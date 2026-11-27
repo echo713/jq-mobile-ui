@@ -1,0 +1,87 @@
+<!doctype html>
+<html class="no-js">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+<meta name="Author" content="ssj" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="renderer" content="webkit">
+<meta http-equiv="Cache-Control" content="no-siteapp"/>
+<title>手机站模板2.2</title>
+
+<link rel="icon" type="image/png" href="../img/favicon.ico">
+
+<link rel="stylesheet" href="../css/amazeui.css">
+<link rel="stylesheet" href="../font/iconfont.css">
+<link rel="stylesheet" href="../fonts/font-awesome.css">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/application.css">
+
+<script type="text/javascript" src="../js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="../js/amazeui.js"></script>
+
+<link rel="stylesheet" href="../amplugins/amazeui-markdown/markdown.css"/>
+<script src="../amplugins/amazeui-markdown/markdown.js"></script>	
+<script src="../amplugins/amazeui-markdown/am-btn.js"></script>
+<script src="../amplugins/amazeui-markdown/am-md.js"></script>
+<script src="../amplugins/amazeui-markdown/am-tomd.js"></script>
+
+</head>
+
+<body>
+
+<header class="header header-bar">
+ 	<a onclick="javascript:history.go(-1);" class="btn-left am-icon-chevron-left"></a>
+    <span class="tow1">编辑器</span>    
+</header>
+
+<section class="content">
+	
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>data-api</h3></div>
+	
+	<textarea data-am-md></textarea>
+	
+</div>
+
+
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>js</h3></div>
+	
+	<textarea id="some-textarea"></textarea>
+	
+	<script type="text/javascript">
+		$("#some-textarea").markdown()
+	</script>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>自定义编辑器宽度和高度</h3></div>
+	
+	<textarea data-am-md data-width="300" data-height="300"></textarea>
+	
+</div>
+
+<div class="info2 mg-t15">
+	<div class="stitle"><h3>编辑</h3></div>
+	
+	<div data-provide="am-md-editable">
+	    <h3>amazeui 啦啦啦啦阿拉啦</h3>
+	    <p>通过 "data-provide = am-md-editable" 调用MD编辑器</p>
+	</div>
+	
+</div>
+
+<div class="info2 mg-t15 mg-b20">
+	<div class="stitle"><h3>添加保存按钮</h3></div>
+	
+	<textarea data-am-md data-savable="true"></textarea>
+	
+</div>
+
+</section>
+
+</body>
+</html>
